@@ -1,0 +1,8 @@
+# Clean-room synthetic linear pipeline
+VariablesBegin:
+VariablesEnd:
+Glyph:SAMPLEDATA:signals:1:0:0::
+Glyph:DATAMANIP:kneg:2:40:0::
+Glyph:DATAMANIP:kabs:3:80:0::
+NodeConnection:1:signal:2:i:
+NodeConnection:2:o:3:i:

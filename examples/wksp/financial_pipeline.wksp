@@ -1,0 +1,11 @@
+# Clean-room synthetic financial analysis pipeline
+# Analysis only. Not financial advice.
+#GlyphBegin
+Glyph:SAMPLEDATA:signals::1:0:0::
+Glyph:SIGNAL:kema::2:40:0:: -span 10
+Glyph:SIGNAL:kdiff::3:80:0::
+Glyph:DATAMANIP:kstats::4:120:0::
+#GlyphEnd
+NodeConnection:1:signal:2:i:
+NodeConnection:2:o:3:i:
+NodeConnection:3:o:4:i:

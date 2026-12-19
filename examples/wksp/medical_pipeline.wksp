@@ -1,0 +1,9 @@
+# Clean-room synthetic medical-style phantom pipeline
+# Educational / non-clinical. Not medical advice or a diagnostic device.
+#GlyphBegin
+Glyph:SAMPLEDATA:images::1:0:0::
+Glyph:DATAMANIP:kabs::2:40:0::
+Glyph:DATAMANIP:kstats::3:80:0::
+#GlyphEnd
+NodeConnection:1:image:2:i:
+NodeConnection:2:o:3:i:

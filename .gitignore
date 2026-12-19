@@ -11,3 +11,7 @@ build/
 Thumbs.db
 .idea/
 .vscode/
+rust/target/
+ir_store.sqlite
+ir_runs/
+*.sqlite

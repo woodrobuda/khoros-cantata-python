@@ -1,0 +1,43 @@
+[package]
+name = "khoros_cantata"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Clean-room Rust port of the public khoros-cantata-python reconstruction"
+readme = "README.md"
+default-run = "khoros-cantata"
+
+[lib]
+name = "khoros_cantata"
+path = "src/lib.rs"
+
+[[bin]]
+name = "khoros-cantata"
+path = "src/bin/cli.rs"
+
+[[bin]]
+name = "parity-dump"
+path = "src/bin/parity_dump.rs"
+
+[features]
+default = []
+ai = []
+
+[dependencies]
+ndarray = "0.16"
+rustfft = "6.2"
+num-complex = "0.4"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "1.0"
+regex = "1.11"
+rusqlite = { version = "0.41", features = ["bundled"] }
+sha2 = "0.10"
+byteorder = "1.5"
+
+[dev-dependencies]
+tempfile = "3.14"
+approx = "0.5"

@@ -8,3 +8,5 @@ datasets are not included in this repository. References to the historical
 software are descriptive; Khoros and Cantata are names associated with their
 respective original owners. This independent reconstruction is not an official
 product of those owners.
+
+Copyright 2026 Roy Woods

@@ -1,0 +1,8 @@
+# Khoros 2.x empty-label glyph form
+#GlyphBegin
+Glyph:DATAMANIP:kgsin::1:0:0:: -wsize 8 -wnum 1
+Glyph:DATAMANIP:kfft::7:185:225:: -dir 0 -scale 1 -w 
+Glyph:DATAMANIP:kmul::55:385:105:: -real 1
+#GlyphEnd
+NodeConnection:1:o:7:i:
+NodeConnection:7:o:55:i1:
