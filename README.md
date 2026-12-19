@@ -383,6 +383,13 @@ When adding compatibility behavior, document the evidence behind it.
 
 ---
 
+## Rust port, examples, and information retrieval
+
+A clean-room Rust port lives under `rust/`. Synthetic `.wksp` examples are in
+`examples/wksp/`. See `docs/USER_MANUAL.md`, `docs/WKSP_CHEATSHEET.md`, and
+`docs/DEVELOPER_SPEC.md`. The original Python package remains the behavioral
+reference and is unchanged.
+
 ## License and provenance
 
 This project is licensed under the Apache License, Version 2.0; see [`LICENSE`](LICENSE). The license applies to project materials included in this repository, not to external historical Khoros materials that are not included here.

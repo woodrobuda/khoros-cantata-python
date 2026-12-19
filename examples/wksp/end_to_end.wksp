@@ -1,0 +1,8 @@
+# Clean-room synthetic end-to-end workflow
+#GlyphBegin
+Glyph:DATAMANIP:kgsin::1:0:0:: -wsize 8 -wnum 1
+Glyph:DATAMANIP:kfft::2:40:0:: -dir 0 -scale 1 -w
+Glyph:DATAMANIP:kcmplx2real::3:80:0:: -logmag1
+#GlyphEnd
+NodeConnection:1:o:2:i:
+NodeConnection:2:o:3:i:

@@ -1,0 +1,11 @@
+# Clean-room synthetic loop / procedure layout
+VariablesBegin:
+count=3
+VariablesEnd:
+#GlyphBegin
+Glyph:SAMPLEDATA:signals::1:0:0::
+Glyph:DATAMANIP:kabs::2:40:0::
+#GlyphEnd
+#ConnectionBegin
+NodeConnection:1:signal:2:i:
+#ConnectionEnd

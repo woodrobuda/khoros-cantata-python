@@ -1,0 +1,10 @@
+# Clean-room synthetic branch / conditional layout
+#GlyphBegin
+Glyph:SAMPLEDATA:signals::1:0:0::
+Glyph:DATAMANIP:kabs::2:20:0::
+Conditional:CTRL:kif:gate:3:40:0:: -expr 1
+Glyph:DATAMANIP:kneg::4:80:0::
+#GlyphEnd
+NodeConnection:1:signal:2:i:
+NodeConnection:2:o:3:i:
+NodeConnection:3:o:4:i:
